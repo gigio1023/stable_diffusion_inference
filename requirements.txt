@@ -1,4 +1,4 @@
-opencv-python~=4.6.0.66
+opencv-python~=4.13.0.92
 Pillow
 pudb==2019.2
 imageio
